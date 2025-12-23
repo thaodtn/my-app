@@ -1,0 +1,11 @@
+.responseSuccess {
+    color: blue;
+}
+
+.responseError {
+    color:red;
+}
+
+.container {
+    background-color: lightblue;
+}
